@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Stars Market</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="https://static.bongda24h.vn/medias/original/2024/05/25/cristiano-ronaldo-2505161357.jpg" type="image/x-icon">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-futbol"></i>
+                <span>Football Stars Market</span>
+            </div>
+            
+            <div class="nav-filters">
+                <div class="filter-group">
+                    <label for="nationality-filter">Nationality:</label>
+                    <select id="nationality-filter">
+                        <option value="">All Nationalities</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="club-filter">Club:</label>
+                    <select id="club-filter">
+                        <option value="">All Clubs</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="price-filter">Price Range:</label>
+                    <select id="price-filter">
+                        <option value="">All Prices</option>
+                        <option value="0-50000000">Under €50M</option>
+                        <option value="50000000-100000000">€50M - €100M</option>
+                        <option value="100000000-150000000">€100M - €150M</option>
+                        <option value="150000000-999999999">Over €150M</option>
+                    </select>
+                </div>
+                
+                <button id="reset-filters" class="reset-btn">
+                    <i class="fas fa-undo"></i> Reset
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="header-section">
+                <h1>Available Football Stars</h1>
+                <p>Discover and acquire the world's finest football talents</p>
+            </div>
+            
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <span id="total-players">0</span>
+                    <label>Total Players</label>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-euro-sign"></i>
+                    <span id="total-value">€0</span>
+                    <label>Total Value</label>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-flag"></i>
+                    <span id="nationalities">0</span>
+                    <label>Nationalities</label>
+                </div>
+            </div>
+            
+            <div class="players-grid" id="players-grid">
+                <!-- Players will be dynamically loaded here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Player Detail Modal -->
+    <div id="player-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-content">
+                <!-- Modal content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Delete Confirmation Modal -->
+    <div id="delete-modal" class="modal">
+        <div class="modal-content delete-modal">
+            <h3>Confirm Delete</h3>
+            <p>Are you sure you want to delete this player?</p>
+            <div class="modal-buttons">
+                <button id="confirm-delete" class="btn btn-danger">Delete</button>
+                <button id="cancel-delete" class="btn btn-secondary">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
